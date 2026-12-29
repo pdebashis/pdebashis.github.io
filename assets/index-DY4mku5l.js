@@ -1122,7 +1122,7 @@ Final latent → VAE Decoder → Image</pre>
     
     <p class="mb-4">There was a long call with the onsite lead who probed me for reasons for leaving and then coming back after just 2 years - where I explained all the above but in a more politically correct manner. I receiver the offer as promised afterwards while i was in notice period.</p>
 
-  `},eb=Object.freeze(Object.defineProperty({__proto__:null,POST_1:Py},Symbol.toStringTag,{value:"Module"})),tb={id:"20",title:"Year in photos: 2026",excerpt:"",date:"Dec 29, 2026",publish:!0,tags:["Personal"],url:"/blog/year-in-photos-2026",content:`
+  `},eb=Object.freeze(Object.defineProperty({__proto__:null,POST_1:Py},Symbol.toStringTag,{value:"Module"})),tb={id:"20",title:"Year in photos",excerpt:"",date:"Dec 29, 2026",publish:!0,tags:["Personal"],url:"/blog/year-in-photos-2026",content:`
     <div id="post-2026">
       <style>
         #post-2026 .shortlist-photo { display: block; width: 100%; max-width: 100%; height: auto; margin: 0; border-radius: 0.375rem; background: #e5e7eb; }
